@@ -10,6 +10,7 @@ The main focus of the tool is to support 5D's Tag Force 6, but very similar card
 
 # Yu-Gi-Oh! Rush Duel: Dawn of the Battle Royale, 2021, Switch
 
+- `.ab` UnityFS can be extracted with [UABE](https://github.com/SeriousCache/UABE)
 - No Huffman encoding
 - No Dictionary
 - UTF-8
