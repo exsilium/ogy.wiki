@@ -14,3 +14,9 @@ The main focus of the tool is to support 5D's Tag Force 6, but very similar card
 - No Huffman encoding
 - No Dictionary
 - UTF-8
+
+# Bundle formats
+
+## `.ehp`
+
+A custom bundle format, there are multiple extraction and repackers that have been made available. `ogy` also now support extracting and updating the file directly. Documentation on the bundle format is available as a [Kaitai Structure](https://github.com/exsilium/ogy/blob/master/doc/ehp.ksy)
